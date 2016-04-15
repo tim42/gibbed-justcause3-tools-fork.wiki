@@ -17,8 +17,9 @@ Batch execution utilities:
 * [[RecurseBatchAndPack]]
 
 Misc (utilities):
-* [[HashName]]
 * [[GenerateNameList]]
+* [[QueryHashList]]
+* [[HashName]]
 * [[GenerateFileName]]
 * [[RebuildFileList]]
 * [[SkyFortressPacker]]
